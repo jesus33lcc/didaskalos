@@ -1,0 +1,197 @@
+<!doctype html>
+<html lang="es" data-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Didáskalos · Diccionario de griego clásico</title>
+    <meta
+      name="description"
+      content="Diccionario abierto de griego clásico a español, con cada acepción apoyada en pasajes reales del corpus. Próximamente en didaskalos.es"
+    />
+    <link rel="canonical" href="https://didaskalos.es/" />
+    <link rel="icon" href="marca/symbol.svg" type="image/svg+xml" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://didaskalos.es/" />
+    <meta property="og:title" content="Didáskalos · Diccionario de griego clásico" />
+    <meta property="og:description" content="Diccionario abierto de griego clásico a español. Próximamente." />
+    <meta property="og:locale" content="es_ES" />
+    <meta name="twitter:card" content="summary" />
+
+    <!-- Quién hay detrás, en el formato que leen los buscadores. El `sameAs` es lo que dice que
+         «Jesús Luis Condori Chambi» y «jesus33lcc» son la misma persona: sin eso son dos. -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@graph": [
+          {
+            "@type": "Person",
+            "@id": "https://didaskalos.es/#jesus",
+            "name": "Jesús Luis Condori Chambi",
+            "alternateName": "jesus33lcc",
+            "jobTitle": "Desarrollador web",
+            "worksFor": { "@type": "Organization", "name": "GNOSS" },
+            "alumniOf": [
+              { "@type": "EducationalOrganization", "name": "IES Comercio" },
+              { "@type": "EducationalOrganization", "name": "FPD Rioja" }
+            ],
+            "address": {
+              "@type": "PostalAddress",
+              "addressLocality": "Logroño",
+              "addressRegion": "La Rioja",
+              "addressCountry": "ES"
+            },
+            "knowsAbout": [
+              "C#",
+              ".NET",
+              "ASP.NET Core",
+              "Java",
+              "Kotlin",
+              "Android",
+              "Python",
+              "Big Data",
+              "Apache Spark",
+              "Machine Learning",
+              "Docker",
+              "SQL Server",
+              "Griego clásico"
+            ],
+            "sameAs": [
+              "https://github.com/jesus33lcc",
+              "https://www.linkedin.com/in/jesus-luis-condori-chambi"
+            ]
+          },
+          {
+            "@type": "WebSite",
+            "@id": "https://didaskalos.es/#web",
+            "url": "https://didaskalos.es/",
+            "name": "Didáskalos",
+            "description": "Diccionario abierto de griego clásico a español, con cada acepción apoyada en pasajes reales del corpus.",
+            "inLanguage": "es",
+            "author": { "@id": "https://didaskalos.es/#jesus" },
+            "creator": { "@id": "https://didaskalos.es/#jesus" },
+            "license": "https://creativecommons.org/licenses/by-sa/4.0/"
+          }
+        ]
+      }
+    </script>
+
+    <!-- El tema, antes de pintar, o quien tenga el sistema en oscuro se come un fogonazo blanco. -->
+    <script>
+      (() => {
+        try {
+          const g = localStorage.getItem('didaskalos-tema');
+          const oscuro = g ? g === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+          document.documentElement.dataset.theme = oscuro ? 'dark' : 'light';
+        } catch {
+          /* Sin localStorage se queda el claro del atributo. */
+        }
+      })();
+    </script>
+
+    <link rel="preload" href="fonts/didot-400-n-greek.woff2" as="font" type="font/woff2" crossorigin />
+    <link rel="stylesheet" href="fonts.css" />
+    <link rel="stylesheet" href="estilos.css" />
+  </head>
+
+  <body class="paper-grain">
+    <span class="folio" aria-hidden="true">— i —</span>
+
+    <header class="cabecera">
+      <p class="marca">
+        <img class="marca-sello marca-sello-claro" src="marca/symbol.svg" alt="" aria-hidden="true" />
+        <img class="marca-sello marca-sello-oscuro" src="marca/symbol-dark.svg" alt="" aria-hidden="true" />
+        <span class="marca-nombre">Didáskalos</span>
+      </p>
+
+      <button type="button" class="theme-coin" id="tema" aria-pressed="false" aria-label="Cambiar a modo noche" title="Ἥλιος / Σελήνη">
+        <span class="coin-disc" id="coin" aria-hidden="true">
+          <span class="coin-face coin-sun">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <circle cx="12" cy="12" r="4.2" stroke="currentColor" stroke-width="1.6" />
+              <path
+                d="M12 6V2.5M16.7 8.3l1.6-1.3M17.9 13.3l3.4.8M14.6 17.4l.9 1.8M9.4 17.4l-1.5 3.2M6.2 13.3l-2-.5M7.3 8.3 4.6 6.1"
+                stroke="currentColor"
+                stroke-width="1.6"
+                stroke-linecap="round"
+              />
+            </svg>
+          </span>
+          <span class="coin-face coin-moon">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+              <path d="M5 12a7 7 0 0 0 14 0 9.8 9.8 0 0 1-14 0Z" stroke="currentColor" stroke-width="1.6" stroke-linejoin="round" />
+              <path
+                d="M12 3.4l.7 1.7 1.7.7-1.7.7-.7 1.7-.7-1.7-1.7-.7 1.7-.7z"
+                stroke="currentColor"
+                stroke-width="1.1"
+                stroke-linejoin="round"
+              />
+            </svg>
+          </span>
+        </span>
+      </button>
+    </header>
+
+    <main class="hoja">
+      <!-- La portada ES una entrada de diccionario: en vez de prometerlo, lo enseña. -->
+      <article class="entrada">
+        <div class="kinetic" id="kinetic" lang="grc" role="img" aria-label="διδάσκαλος declinándose">
+          <span class="kinetic-ghost greek" id="ghost" aria-hidden="true">διδάσκαλος</span>
+          <span class="stem greek" id="stem">διδάσκαλ</span><span class="ending greek" id="ending">ος</span>
+        </div>
+
+        <p class="glosa">maestro, preceptor; el que enseña o instruye</p>
+
+        <p class="aparato">
+          <sup id="ap-n">1</sup>
+          <span id="ap-caso">Nom.</span> ·
+          <span class="greek ap-forma" lang="grc"><span id="ap-art">ὁ</span> <span class="ap-tema" id="ap-tema">διδάσκαλ</span><span id="ap-fin">ος</span></span> ·
+          <span class="aparato-tr" id="ap-tr">«el maestro (suj.)»</span>
+        </p>
+
+        <p class="translit" id="ap-tl">didáskalos</p>
+
+        <div class="pips" role="tablist" aria-label="Casos"></div>
+      </article>
+
+      <hr class="filete" />
+
+      <section class="estado" aria-labelledby="que-es">
+        <h2 class="oculto" id="que-es">Qué es Didáskalos</h2>
+        <p class="estado-texto">
+          Diccionario abierto de griego clásico a español, con cada acepción apoyada en pasajes reales del corpus.
+        </p>
+
+        <hr class="filete-seccion" />
+
+        <figure class="cita">
+          <blockquote>
+            <p class="cita-griego greek" lang="grc">πόλεμος βίαιος <span class="hl">διδάσκαλος</span></p>
+            <p class="cita-trad">la guerra es una maestra violenta</p>
+          </blockquote>
+          <figcaption class="cita-ref">Tucídides, <cite>Historia</cite> 3.82</figcaption>
+        </figure>
+
+        <p class="horizonte">Próximamente.</p>
+
+        <a class="enlace" href="https://github.com/jesus33lcc/didaskalos">
+          Ver el código en GitHub
+          <span class="diple" aria-hidden="true" title="Diple: digno de atención">›</span>
+        </a>
+      </section>
+    </main>
+
+    <footer class="colofon">
+      <p>
+        Un proyecto de <a href="https://github.com/jesus33lcc" rel="me">Jesús Luis Condori Chambi</a>,
+        <span class="nowrap">desarrollador en Logroño, La Rioja</span>.
+      </p>
+      <p>
+        Textos de <a href="https://www.perseus.tufts.edu/">Perseus Digital Library</a> y
+        <a href="https://opengreekandlatin.org/">Open Greek and Latin</a>, <span class="nowrap">CC BY-SA</span>.
+      </p>
+    </footer>
+
+    <script src="pagina.js" defer></script>
+  </body>
+</html>

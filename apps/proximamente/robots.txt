@@ -1,0 +1,6 @@
+# Se deja pasar a todo el mundo, buscadores y rastreadores de IA incluidos: la idea de un
+# diccionario abierto es justamente que se encuentre y se cite.
+User-agent: *
+Allow: /
+
+Sitemap: https://didaskalos.es/sitemap.xml
