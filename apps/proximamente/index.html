@@ -9,14 +9,32 @@
       content="Diccionario abierto de griego clásico a español, con cada acepción apoyada en pasajes reales del corpus. Próximamente en didaskalos.es"
     />
     <link rel="canonical" href="https://didaskalos.es/" />
+    <!-- Iconos por capas: el .ico clásico (Google lo pide en raíz y ≥48px),
+         el SVG para navegadores modernos, el PNG grande para resultados y
+         Android, y el apple-touch sobre el papel de la casa. -->
+    <link rel="icon" href="favicon.ico" sizes="48x48" />
     <link rel="icon" href="marca/symbol.svg" type="image/svg+xml" />
+    <link rel="icon" href="marca/icon-192.png" type="image/png" sizes="192x192" />
+    <link rel="apple-touch-icon" href="marca/apple-touch-icon.png" />
 
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://didaskalos.es/" />
     <meta property="og:title" content="Didáskalos · Diccionario de griego clásico" />
     <meta property="og:description" content="Diccionario abierto de griego clásico a español. Próximamente." />
     <meta property="og:locale" content="es_ES" />
-    <meta name="twitter:card" content="summary" />
+    <meta property="og:site_name" content="Didáskalos" />
+    <meta property="og:image" content="https://didaskalos.es/marca/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Didáskalos: diccionario abierto de griego clásico a español" />
+    <meta property="og:image:type" content="image/png" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:image" content="https://didaskalos.es/marca/og.png" />
+
+    <!-- La barra del navegador en el móvil, a juego con el papel de día y la tinta de noche. En
+         hexadecimal y no en oklch como el resto del CSS: aquí no todos los navegadores lo entienden. -->
+    <meta name="theme-color" content="#f7f3eb" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#12181f" media="(prefers-color-scheme: dark)" />
 
     <!-- Quién hay detrás, en el formato que leen los buscadores. El `sameAs` es lo que dice que
          «Jesús Luis Condori Chambi» y «jesus33lcc» son la misma persona: sin eso son dos. -->
@@ -62,6 +80,20 @@
             ]
           },
           {
+            "@type": "Organization",
+            "@id": "https://didaskalos.es/#org",
+            "name": "Didáskalos",
+            "url": "https://didaskalos.es/",
+            "logo": {
+              "@type": "ImageObject",
+              "url": "https://didaskalos.es/marca/icon-512.png",
+              "width": 512,
+              "height": 512
+            },
+            "founder": { "@id": "https://didaskalos.es/#jesus" },
+            "sameAs": ["https://github.com/jesus33lcc/didaskalos"]
+          },
+          {
             "@type": "WebSite",
             "@id": "https://didaskalos.es/#web",
             "url": "https://didaskalos.es/",
@@ -70,6 +102,7 @@
             "inLanguage": "es",
             "author": { "@id": "https://didaskalos.es/#jesus" },
             "creator": { "@id": "https://didaskalos.es/#jesus" },
+            "publisher": { "@id": "https://didaskalos.es/#org" },
             "license": "https://creativecommons.org/licenses/by-sa/4.0/"
           }
         ]
